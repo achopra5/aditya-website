@@ -1,11 +1,64 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Aditya Chopra">
+  <main class="min-h-screen bg-zinc-950 text-zinc-100">
+    <section class="mx-auto flex min-h-screen max-w-5xl flex-col justify-center px-6 py-24">
+      <p class="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-zinc-400">
+        AI Systems · GPU Infrastructure · Agentic AI on HPC
+      </p>
+
+      <h1 class="max-w-4xl text-5xl font-semibold tracking-tight text-white md:text-7xl">
+        Aditya Chopra
+      </h1>
+
+      <p class="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
+        Computer Science student at Stevens Institute of Technology building systems at the intersection of
+        LLM inference, CUDA kernels, distributed GPU computing, and quant infrastructure.
+      </p>
+
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#projects" class="rounded-full bg-white px-5 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200">
+          View Projects
+        </a>
+        <a href="#writing" class="rounded-full border border-zinc-700 px-5 py-3 text-sm font-semibold text-zinc-100 transition hover:border-zinc-400">
+          Read Notes
+        </a>
+      </div>
+
+      <section id="projects" class="mt-24 grid gap-4 md:grid-cols-2">
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
+          <h2 class="text-xl font-semibold text-white">Agentic AI on Polaris</h2>
+          <p class="mt-3 text-sm leading-6 text-zinc-400">
+            Deploying local LLM and agentic workflows on ALCF Polaris using vLLM, OpenAI-compatible APIs,
+            Ray, tensor parallelism, and A100 GPUs.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
+          <h2 class="text-xl font-semibold text-white">FlashAttention + Paged Attention</h2>
+          <p class="mt-3 text-sm leading-6 text-zinc-400">
+            CUDA attention kernels comparing vanilla attention, FlashAttention-style prefill, and paged KV-cache decode.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
+          <h2 class="text-xl font-semibold text-white">RL Trading Agent</h2>
+          <p class="mt-3 text-sm leading-6 text-zinc-400">
+            Reinforcement learning trading experiments using SHIFT Simulator, Stable-Baselines3, PPO, DQN,
+            reward shaping, and inventory-aware observations.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
+          <h2 class="text-xl font-semibold text-white">Market Anomaly Detection</h2>
+          <p class="mt-3 text-sm leading-6 text-zinc-400">
+            Quant ML project involving feature engineering, model comparison, class imbalance handling,
+            and precision-recall evaluation.
+          </p>
+        </div>
+      </section>
+    </section>
+  </main>
 </Layout>
